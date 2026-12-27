@@ -2,6 +2,8 @@
 
 A responsive online shop built with **React 19 and Redux**: browse products, filter and sort them, fill a cart, log in and place an order.
 
+**[Live demo](https://ecommerce-a56w.vercel.app)**
+
 ![Shop page](docs/screenshot.png)
 
 ## Features
